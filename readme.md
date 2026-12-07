@@ -63,7 +63,7 @@ Tandem Tales is released under the GNU General Public License version 3.0 (GPL
 3). This means you are free to share and modify this software, even for
 commercial purposes, as long as you give credit to the original creators and you
 also release your modifications under the GPL 3 license. See the license file
-for details. The University of Kentucky retains all right not specifically
+for details. The University of Kentucky retains all rights not specifically
 granted.
 
 To license Tandem Tales or this library for a project not compatible with the
