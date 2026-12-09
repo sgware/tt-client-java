@@ -57,7 +57,8 @@ description, example, and API reference.
 Tandem Tales and its associated libraries were developed by Stephen G. Ware PhD,
 Associate Professor of Computer Science at the University of Kentucky.
 Development was sponsored in part by a grant from the US National Science
-Foundation, #2145153.
+Foundation (Grant #2145153) and the US Army Research Office (Grant
+W911NF-24-1-0195).
 
 Tandem Tales is released under the GNU General Public License version 3.0 (GPL
 3). This means you are free to share and modify this software, even for
